@@ -47,3 +47,5 @@ import de.gurkenlabs.litiengine.Game;
 ```
 This simple example should spawn an empty window with the title *LITIengine Game 1.0 - The ultimate java game engine*. By default the mouse is locked to the game window so you might wanna close the frame with `Alt - F4` on windows or the respective shortcuts on linux and mac. 
 In a more sophisticated game you will most likely bind some other key (like `ESC`) or provide a GUIComponent to exit the application.
+
+[[images/empty-game.PNG]]
