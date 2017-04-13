@@ -30,14 +30,20 @@ Unpack it to any location you want. The source code comes with an eclipse projec
 * Navigate to Project *Properties/Java Build Path/Projects*
 * Click *Add...* and search for the *litiengine* project in your workspace
 * Expand the *litiengine* project in the *Required projects on the build path* tree
-* Also add the *lib* folder as *Native library location*
+* Add the *litiengine/lib* folder as *Native library location*
 * Apply the changes by clicking *OK*
 
-## Run the game
-* Create class with an application entry point as follows
+## Test the setup by running the game
+Create a class with an application entry point as follows:
 ```java
   public static void main(String[] args) {
     Game.init();
     Game.start();
   }
 ``` 
+Make sure to import 
+```java
+import de.gurkenlabs.litiengine.Game;
+```
+This simple example should spawn an empty window with the title *LITIengine Game 1.0 - The ultimate java game engine*. By default the mouse is locked to the game window so you might wanna close the frame with `Alt - F4` on windows or the respective shortcuts on linux and mac. 
+In a more sophisticated game you will most likely bind some other key (like `ESC`) or provide a GUIComponent to exit the application.
