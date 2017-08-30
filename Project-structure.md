@@ -4,6 +4,7 @@
 ### resources
 #### sprites
 - sprites.info
+
 sprite file names need to be unique for a game project
 #### localization
 - strings.properties
