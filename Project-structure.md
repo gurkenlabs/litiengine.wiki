@@ -6,6 +6,9 @@
 - sprites.info
 
 sprite file names need to be unique for a game project
+- custom fonts:
+font names and extension needs to be lower case in order to be deployed properly
+
 #### localization
 - strings.properties
 - strings_{country}_{lang}.properties
