@@ -8,7 +8,7 @@
 sprite file names need to be unique for a game project
 - custom fonts:
 
-font names and extension needs to be lower case in order to be deployed properly
+font extension needs to be lower case in order to be deployed properly (.TTF won't work)
 
 #### localization
 - strings.properties
