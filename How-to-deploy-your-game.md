@@ -1,5 +1,52 @@
 ## Launch4j
+* [Launch4j Website](http://launch4j.sourceforge.net/)
+* [Launch4j Download](https://sourceforge.net/projects/launch4j/)
 
+TODO: Add settings screenshots
+### Example Launch4j settings XML
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<launch4jConfig>
+  <dontWrapJar>false</dontWrapJar>
+  <headerType>gui</headerType>
+  <jar>mylitienginegame-v0.0.1.jar</jar>
+  <outfile>mylitienginegame-v0.0.1.exe</outfile>
+  <errTitle></errTitle>
+  <cmdLine></cmdLine>
+  <chdir>.</chdir>
+  <priority>normal</priority>
+  <downloadUrl>http://java.com/download</downloadUrl>
+  <supportUrl></supportUrl>
+  <stayAlive>false</stayAlive>
+  <restartOnCrash>true</restartOnCrash>
+  <manifest></manifest>
+  <icon>mylitienginegame.ico</icon>
+  <jre>
+    <path></path>
+    <bundledJre64Bit>false</bundledJre64Bit>
+    <bundledJreAsFallback>false</bundledJreAsFallback>
+    <minVersion>1.8.0</minVersion>
+    <maxVersion></maxVersion>
+    <jdkPreference>preferJre</jdkPreference>
+    <runtimeBits>64/32</runtimeBits>
+  </jre>
+  <versionInfo>
+    <fileVersion>1.0.0.0</fileVersion>
+    <txtFileVersion>1.0.0.0</txtFileVersion>
+    <fileDescription>mylitienginegame</fileDescription>
+    <copyright>gurkenlabs</copyright>
+    <productVersion>0.0.1.0</productVersion>
+    <txtProductVersion>v0.0.1-alpha</txtProductVersion>
+    <productName>mylitienginegame</productName>
+    <companyName>gurkenlabs.de</companyName>
+    <internalName>mylitienginegame</internalName>
+    <originalFilename>mylitienginegame-v0.0.1.exe</originalFilename>
+    <trademarks></trademarks>
+    <language>ENGLISH_US</language>
+  </versionInfo>
+</launch4jConfig>
+```
 ## Create an ant script
 ### Example Ant script using Launch4j
 ```xml
