@@ -33,6 +33,12 @@ Unpack it to any location you want. The source code comes with an eclipse projec
 * Add the *litiengine/lib* folder as *Native library location*
 * Apply the changes by clicking *OK*
 
+### Using Maven
+* TODO: Describe this
+
+### Using Gradle
+* TODO: Describe this
+
 ## Test the setup by running the game
 Create a class with an application entry point as follows:
 ```java
