@@ -1,4 +1,4 @@
-Welcome to the litiengine wiki!
+Welcome to the LITIengine documentation page!
 
 ## Getting Started
 
