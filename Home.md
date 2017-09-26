@@ -2,7 +2,7 @@
 
 # LITIengine documentation
 
-_More documentation will follow as the development proceeds..._
+_More documentation will follow as the development of the framework proceeds..._
 ## Getting Started
 
 * [Setup Eclipse project](https://github.com/gurkenlabs/litiengine/wiki/Setup-Eclipse-Project)
