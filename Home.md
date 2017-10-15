@@ -13,6 +13,7 @@ _More documentation will follow as the development of the framework proceeds..._
 
 
 ## Create a game project
+* Create a map with the tiled editor
 
 ## Deploy your game
 ### Windows
