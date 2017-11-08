@@ -1,4 +1,4 @@
-## Q: How to use steamworks4j SteamAPI from an IDE?`
+## Q: How to use steamworks4j SteamAPI from an IDE?
 1. You need to have created the game on [Steamworks](https://partner.steamgames.com) in order to have an _appID_
 2. Create an `steam_appid.txt` file containing only the _appID_ of your game
 3. Copy the `steam_appid.txt` to the _working directory_ of your app.
