@@ -8,7 +8,9 @@ If you have any questions, don't hesitate to **open a new issue [HERE](https://g
 _More documentation will follow as the development of the framework proceeds..._
 ## Getting Started
 
-* [Setup Eclipse project](https://github.com/gurkenlabs/litiengine/wiki/Setup-Eclipse-Project)
+* [(1) Setup the Game Project](https://litiengine.com/getting-started-setup-the-game-project/)
+* [(2) Create and Configure a Simple Game](https://litiengine.com/getting-started-create-and-configure-a-simple-game)
+* (3) Load a .tmx Map and add a controllable Player
 
 
 
