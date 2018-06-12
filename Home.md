@@ -12,10 +12,19 @@ _More documentation will follow as the development of the framework proceeds..._
 2. [Create and Configure a Simple Game](https://litiengine.com/getting-started-create-and-configure-a-simple-game)
 3. Load a .tmx Map and add a controllable Player
 
-
-
-## Create a game project
-* Create a map with the tiled editor
+## Topics for tutorials
+* How to create a custom configuration?
+* What are Screens and how to work with them?
+* How to use the utiLITI editor?
+  * General controls
+  * ...
+  * Import the project file (.litidata) in your 
+* How to manage you game resources?
+  * Using the utiLITI editor
+  * manually
+* How to implement custom entities?
+* How to extend existing entity classes (e.g. `Creature`, `Prop`, ...)?
+* How to make your game localizable?
 
 ## Deploy your game
 ### Windows
