@@ -10,7 +10,9 @@ _More documentation will follow as the development of the framework proceeds..._
 
 1. [Setup the Game Project](https://litiengine.com/getting-started-setup-the-game-project/)
 2. [Learning the Basics](https://litiengine.com/getting-started-learning-the-basics)
-3. Load a .tmx Map and add a controllable Player
+3. Configuring the Game
+4. Loading a .tmx Map
+5. Working with Entities
 
 ## Topics for tutorials
 * How to create a custom configuration?
